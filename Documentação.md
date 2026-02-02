@@ -8,7 +8,7 @@ O gênero "Space Shooter" (atirador espacial) é um tipo de jogo de ação que s
 ### 2.1 Funcionalidades Principais
 * **Motor do Jogo:**
 
-    Geração aleatória de asteróides
+    Geração aleatória de naves
 
     Movimentação(Livre pela tela)
 
@@ -29,8 +29,10 @@ O gênero "Space Shooter" (atirador espacial) é um tipo de jogo de ação que s
 ### 2.2 Arquitetura do Código
 Asteroid Destruction/                
 ├── main.py            # Lógica principal (estado do jogo, loop principal)                  
-├── button.py          # Funcionamento dos botões                                    
-├── jogador.py          # Movimentação do player                   
+├── botao.py          # Funcionamento dos botões                                    
+├── jogador.py          # Movimentação do player 
+├──inimigo.py
+├──tiro.py                  
 └── assets/            # Renderização gráfica (Pygame)                                             
     ├─── background          
     ├─── jogador                        
